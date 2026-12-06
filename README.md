@@ -1,13 +1,13 @@
-# 10 outils utiles — gratuits, hors-ligne, open source
+# 20 outils utiles — gratuits, hors-ligne, open source
 
-> **10 outils pratiques que tout le monde peut utiliser dès aujourd'hui.**
+> **20 outils pratiques que tout le monde peut utiliser dès aujourd'hui.**
 > Chaque outil fonctionne en 2 minutes, sans compte, sans abonnement, sans envoi de données.
 > La plupart n'ont besoin que de Python — certains, d'aucune dépendance du tout.
 
 ## ملخص بالعربية
-10 أدوات مجانية ومفتوحة المصدر، تعمل دون إنترنت وتحافظ على خصوصيتك: ملفات PDF، تنظيم الملفات، التركيز، المصاريف، رموز QR، كلمات المرور، الصور، تعلم اللغات، السيرة الذاتية، والعادات اليومية. اختر أداة، جرّبها في دقيقتين، وإذا أعجبتك ضع نجمة ⭐.
+20 أداة مجانية ومفتوحة المصدر: 10 أدوات يومية تعمل دون إنترنت وتحافظ على خصوصيتك، و10 أدلة لأدوات Kali Linux للتعلم والأمن السيبراني في مختبر خاص. اختر أداة، جرّبها في دقيقتين، وإذا أعجبتك ضع نجمة ⭐.
 
-## Les 10 outils
+## Les 10 outils du quotidien
 
 | # | Outil | Ce qu'il fait | Pour qui |
 |---|-------|---------------|----------|
@@ -21,6 +21,14 @@
 | 08 | [Flashcards AR–FR–EN](project-08-flashcards-ar-fr-en.md) | Apprenez l'arabe, le français et l'anglais par répétition espacée | Élèves, étudiants, traducteurs |
 | 09 | [Resume Builder](project-09-resume-builder.md) | Un CV professionnel depuis un simple fichier Markdown | Jeunes diplômés, chercheurs d'emploi |
 | 10 | [Habit Tracker](project-10-habit-tracker.md) | Suivez vos habitudes quotidiennes et gardez votre série | Toute personne qui veut progresser |
+
+## + 10 guides Kali Linux
+
+Apprenez les outils de Kali Linux les plus utilisés — Nmap, Wireshark, Burp Suite, SQLMap, Metasploit, Hydra, John the Ripper, Aircrack-ng, theHarvester et Autopsy — avec des exemples concrets et un démarrage en 2 minutes.
+
+👉 **[Voir les 10 guides Kali Linux](kali/README.md)**
+
+> ⚠️ **Usage légal uniquement** : ces guides sont destinés à l'apprentissage et à l'audit de vos propres systèmes, en laboratoire (localhost, votre propre réseau, Metasploitable / DVWA), ou avec une autorisation écrite. Ne testez jamais un système qui ne vous appartient pas.
 
 ## Démarrage rapide
 
